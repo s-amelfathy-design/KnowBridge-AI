@@ -1,0 +1,36 @@
+NovaTech Solutions
+Quality Assurance Procedure
+
+Document ID: OPS-106
+Policy ID: OPS-QUALITY-ASSURANCE
+Department: Operations
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Operations Only
+Document Owner: Quality Assurance Manager
+
+1. Objective
+Ensure correct implementation of quality assurance.
+
+2. Procedure and Requirements
+Requirement 1: All deliverables must pass quality checks before release.
+Requirement 2: The maximum acceptable defect rate is 2%.
+Requirement 3: Critical defects must be resolved within 24 hours.
+Requirement 4: Quality performance reports are reviewed monthly.
+
+3. Escalation
+Contact the Quality Assurance Manager for unresolved issues.
+
+Operational Workflow
+1. Inspect deliverables
+2. Calculate defect rate
+3. Assign corrective actions
+4. Record release decision
+
+Exceptions and Special Cases
+1. Critical defects cannot be waived through the routine monthly review.
+
+Synthetic document for educational use.

@@ -1,0 +1,33 @@
+NovaTech Solutions
+Third-Party Risk Management Guidelines
+
+Document ID: CMP-115
+Policy ID: CMP-THIRD-PARTY-RISK-MANAGEMENT
+Department: Compliance
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Compliance Only
+Document Owner: Third-Party Risk Manager
+
+1. Overview
+Recommended practices for third-party risk management.
+
+2. Guidelines
+- Third-party vendors require risk assessment before approval.
+- High-risk vendors are reassessed every 6 months.
+- Standard-risk vendors are reassessed annually.
+- Vendor approval requires documented compliance verification.
+
+3. Support
+Consult the Third-Party Risk Manager for clarification.
+
+Practical Examples
+1. A high-risk vendor assessed in January is due for reassessment six months later.
+
+Exceptions and Special Cases
+1. Urgent procurement does not remove the requirement for vendor risk assessment before approval.
+
+Synthetic document for educational use.

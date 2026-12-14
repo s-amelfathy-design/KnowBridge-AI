@@ -1,0 +1,36 @@
+NovaTech Solutions
+Device Management Procedure
+
+Document ID: IT-110
+Policy ID: IT-DEVICE-MANAGEMENT
+Department: Information Technology
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: IT Asset Manager
+
+1. Objective
+Ensure correct implementation of device management.
+
+2. Procedure and Requirements
+Requirement 1: Company laptops are replaced every 4 years.
+Requirement 2: Security updates must be installed within 7 days.
+Requirement 3: Lost devices must be reported within 1 hour.
+Requirement 4: Personal devices require IT approval before accessing company resources.
+
+3. Escalation
+Contact the IT Asset Manager for unresolved issues.
+
+Operational Workflow
+1. Register device
+2. Apply security updates
+3. Review replacement eligibility
+4. Record device return
+
+Exceptions and Special Cases
+1. A damaged device can be referred to IT before the normal replacement date.
+
+Synthetic document for educational use.

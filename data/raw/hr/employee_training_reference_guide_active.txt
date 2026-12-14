@@ -1,0 +1,38 @@
+NovaTech Solutions
+Employee Training Reference Guide
+
+Document ID: HR-124
+Policy ID: HR-EMPLOYEE-TRAINING
+Department: Human Resources
+Document Type: Reference Guide
+Version: 2.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Learning and Development Manager
+
+1. Introduction
+Reference information for employee training.
+
+2. Reference Requirements
+Reference ID | Requirement
+REF-001 | Each employee receives an annual training budget of 1500 USD.
+REF-002 | Training expenses require manager approval.
+REF-003 | Mandatory compliance training must be completed annually.
+REF-004 | External certification exams require HR approval.
+
+3. Document Owner
+Learning and Development Manager
+
+Practical Examples
+1. An employee attending a course costing 600 USD will have 900 USD remaining from the 2026 annual training budget.
+2. An employee requesting an external certification must obtain HR approval before registration.
+
+Related Documents
+1. Employee Compensation
+2. Promotion Guidelines
+3. Expense Reimbursement
+4. Regulatory Compliance
+
+Synthetic document for educational use.

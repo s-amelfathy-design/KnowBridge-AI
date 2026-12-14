@@ -1,0 +1,34 @@
+NovaTech Solutions
+Network Access Policy
+
+Document ID: IT-101
+Policy ID: IT-NETWORK-ACCESS
+Department: Information Technology
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Network Security Manager
+
+1. Purpose
+Define the official requirements for network access.
+
+2. Policy Requirements
+1. Remote network access requires an approved VPN.
+2. Multi-factor authentication is mandatory.
+3. Inactive VPN sessions expire after 30 minutes.
+4. Guest network access expires after 24 hours.
+
+3. Responsibilities
+Policy owner: Network Security Manager.
+
+Exceptions and Special Cases
+1. A lost MFA device must be referred to IT before restoring access.
+
+Related Documents
+1. Password Reset Guide
+2. Device Management
+
+Synthetic document for educational use.

@@ -1,0 +1,36 @@
+NovaTech Solutions
+Network Access FAQ
+
+Document ID: IT-116
+Policy ID: IT-NETWORK-ACCESS
+Department: Information Technology
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Network Security Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for network access?
+A:
+- Remote network access requires an approved VPN.
+- Multi-factor authentication is mandatory.
+- Inactive VPN sessions expire after 30 minutes.
+- Guest network access expires after 24 hours.
+
+Q: Who is responsible for this topic?
+A: Network Security Manager.
+
+Q: Who can access this document?
+A: All Employees.
+
+Practical Examples
+1. A guest account issued at noon expires at noon the following day.
+
+Exceptions and Special Cases
+1. A lost MFA device must be referred to IT before restoring access.
+
+Synthetic document for educational use.

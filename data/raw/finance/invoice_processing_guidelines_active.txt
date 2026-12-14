@@ -1,0 +1,33 @@
+NovaTech Solutions
+Invoice Processing Guidelines
+
+Document ID: FIN-111
+Policy ID: FIN-INVOICE-PROCESSING
+Department: Finance
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Finance Only
+Document Owner: Accounts Payable Manager
+
+1. Overview
+Recommended practices for invoice processing.
+
+2. Guidelines
+- Invoices must include a valid purchase order number.
+- Standard payment terms are 30 calendar days.
+- Invoice discrepancies must be resolved within 5 working days.
+- Duplicate invoices must be rejected.
+
+3. Support
+Consult the Accounts Payable Manager for clarification.
+
+Practical Examples
+1. A repeated invoice with the same supplier and invoice number requires duplicate screening.
+
+Exceptions and Special Cases
+1. An invoice without a purchase order must be held for resolution.
+
+Synthetic document for educational use.

@@ -1,0 +1,36 @@
+NovaTech Solutions
+Sales Commission Procedure
+
+Document ID: SAL-107
+Policy ID: SAL-SALES-COMMISSION
+Department: Sales
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Sales Only
+Document Owner: Sales Compensation Manager
+
+1. Objective
+Ensure correct implementation of sales commission.
+
+2. Procedure and Requirements
+Requirement 1: Standard sales commission is 5% of eligible revenue.
+Requirement 2: Sales representatives exceeding their targets by 20% receive an additional 2% commission.
+Requirement 3: Commissions are calculated monthly.
+Requirement 4: Cancelled contracts are excluded from commission calculations.
+
+3. Escalation
+Contact the Sales Compensation Manager for unresolved issues.
+
+Operational Workflow
+1. Collect eligible revenue
+2. Remove cancelled contracts
+3. Calculate commission
+4. Record monthly calculation
+
+Exceptions and Special Cases
+1. Cancelled contracts must be excluded before commission calculation.
+
+Synthetic document for educational use.

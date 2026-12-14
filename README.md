@@ -1,62 +1,169 @@
 
-# KnowBridge AI
-
-### Enterprise Knowledge Assistant | Advanced & Agentic RAG
+# KnowBridge AI - Enterprise Knowledge Dataset
 
 ## Overview
 
-KnowBridge AI is an enterprise AI-powered knowledge assistant designed to help employees retrieve accurate and relevant information from internal company documents using Retrieval-Augmented Generation (RAG).
+This dataset represents the internal enterprise knowledge
+base of NovaTech Solutions, a fictional organization.
 
-The project aims to reduce information retrieval time, minimize hallucinations, and provide reliable, source-grounded answers.
+It is designed to support the development and evaluation
+of advanced and agentic Retrieval-Augmented Generation
+(RAG) systems.
 
-## Planned Features
+## Dataset Statistics
 
-- Multi-format document ingestion (PDF, DOCX, TXT)
-- Intelligent text chunking
-- Semantic search and vector embeddings
-- Hybrid retrieval
-- Document reranking
-- Metadata filtering
-- Source citations
-- Agentic RAG workflows
-- Conversation memory
-- Answer verification
-- Role-based access control
-- RAG evaluation and monitoring
-- Interactive web interface
+| Metric | Value |
+|---|---:|
+| Dataset Version | 2.1 |
+| Total Documents | 260 |
+| Departments | 10 |
+| Business Topics | 50 |
+| Core Business Rules | 200 |
+| Document Formats | 3 |
+| Generated Document Types | 6 |
+| Total Words | 39,318 |
+| Total Characters | 284,888 |
+| Average Words per Document | 151.22 |
+| Maximum Words per Document | 837 |
+| PDF Documents | 92 |
+| DOCX Documents | 88 |
+| TXT Documents | 80 |
+| Total PDF Pages | 194 |
+| Multi-page PDFs | 81 |
+| Maximum PDF Pages | 7 |
+| Department Handbooks | 10 |
+| Active Documents | 237 |
+| Archived Documents | 3 |
+| Documents with Unspecified Status | 20 |
 
-## Planned Technology Stack
+## Departments
 
-| Technology | Purpose |
-|------------|---------|
-| Python | Core programming language |
-| LangChain | RAG pipeline |
-| LangGraph | Agentic workflows |
-| Qdrant | Vector database |
-| Sentence Transformers | Embeddings |
-| Gemini | Large language model |
-| FastAPI | Backend API |
-| Streamlit | User interface |
-| RAGAS | RAG evaluation |
-| Pytest | Automated testing |
-| Docker | Containerization |
-| GitHub Actions | CI/CD |
+| Department | Documents |
+|---|---:|
+| Human Resources | 34 |
+| Information Technology | 31 |
+| Finance | 29 |
+| Operations | 29 |
+| Legal | 28 |
+| Administration | 25 |
+| Customer Support | 21 |
+| Sales | 21 |
+| Engineering | 21 |
+| Compliance | 21 |
 
-## Project Roadmap
+## Document Types
 
-- [ ] Environment setup and GitHub integration
-- [ ] Dataset preparation
-- [ ] Basic RAG implementation
-- [ ] Advanced RAG implementation
-- [ ] Agentic RAG implementation
-- [ ] Backend and frontend development
-- [ ] Evaluation and testing
-- [ ] Deployment and documentation
+- Policies
+- Procedures
+- Guidelines
+- Frequently Asked Questions (FAQs)
+- Reference Guides
+- Department Handbooks
 
-## Project Status
+## Dataset Features
 
-Under active development.
+- Multiple document formats
+- Department-specific business knowledge
+- Document versioning
+- Historical and active policies
+- Effective and expiry dates
+- Role-specific access levels
+- Business rules and approval workflows
+- Practical examples
+- Exceptions and special cases
+- Cross-document references
+- Multi-page documents
+- Hierarchical document sections
+- Short and long document diversity
 
-## Author
+## Department Handbooks
 
-Amel Emad Mohamed
+The dataset includes ten department-level handbooks
+that consolidate existing business knowledge into
+larger structured documents.
+
+These documents contain:
+
+- Executive summaries
+- Tables of contents
+- Hierarchical sections and subsections
+- Business requirements
+- Operational workflows
+- Practical examples
+- Exceptions and special cases
+- Related document references
+- Document governance information
+
+They are designed to support the evaluation of
+different document processing and chunking strategies.
+
+## Metadata
+
+The metadata.json file contains:
+
+- Document ID
+- Policy ID
+- Title
+- Department
+- Document Type
+- File Name
+- File Type
+- File Path
+- Version
+- Status
+- Effective Date
+- Expiry Date
+- Access Level
+- Document Owner
+- Character Count
+
+## Quality Validation
+
+| Validation Check | Result |
+|---|---|
+| Successfully Loaded Documents | 260/260 |
+| Failed Documents | 0 |
+| Empty Documents | 0 |
+| Exact Duplicate Documents | 0 |
+| Unique Document IDs | 260 |
+| Duplicate Document IDs | 0 |
+| Metadata Validation Errors | 0 |
+| Historical Policy Linkage | Passed |
+
+## Intended RAG Use Cases
+
+- Semantic Search
+- Hybrid Search
+- Metadata Filtering
+- Temporal Retrieval
+- Role-Based Access Control
+- Multi-Document Question Answering
+- Source Citation
+- Recursive Chunking
+- Semantic Chunking
+- Hierarchical Chunking
+- Parent-Child Retrieval
+- Agentic Retrieval
+- Retrieval Evaluation
+
+These are intended system capabilities and evaluation
+scenarios, not necessarily implemented features.
+
+## Current Limitations
+
+- The dataset is entirely synthetic.
+- Twenty original documents have incomplete
+  versioning metadata.
+- Twenty-one documents contain fewer than 100 words.
+- Most documents remain relatively short.
+- Semantic consistency requires further validation.
+- Exact duplicate checks do not detect semantic
+  duplication.
+- Department handbooks intentionally consolidate
+  information from existing business documents.
+
+## Disclaimer
+
+All documents, policies, business rules, and
+organizational information are fictional and intended
+exclusively for educational and research purposes.

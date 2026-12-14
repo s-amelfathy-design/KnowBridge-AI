@@ -1,0 +1,33 @@
+NovaTech Solutions
+Disaster Recovery Guidelines
+
+Document ID: IT-113
+Policy ID: IT-DISASTER-RECOVERY
+Department: Information Technology
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: IT Only
+Document Owner: IT Continuity Manager
+
+1. Overview
+Recommended practices for disaster recovery.
+
+2. Guidelines
+- Critical systems have a recovery time objective of 4 hours.
+- The recovery point objective is 1 hour.
+- Disaster recovery exercises occur every 6 months.
+- Recovery activities require incident manager approval.
+
+3. Support
+Consult the IT Continuity Manager for clarification.
+
+Practical Examples
+1. A critical outage at 9 AM has a recovery target of 1 PM.
+
+Exceptions and Special Cases
+1. A missed recovery objective must be recorded and escalated to the incident manager.
+
+Synthetic document for educational use.

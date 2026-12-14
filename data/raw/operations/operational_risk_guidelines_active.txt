@@ -1,0 +1,33 @@
+NovaTech Solutions
+Operational Risk Guidelines
+
+Document ID: OPS-115
+Policy ID: OPS-OPERATIONAL-RISK
+Department: Operations
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Operations Only
+Document Owner: Operational Risk Manager
+
+1. Overview
+Recommended practices for operational risk.
+
+2. Guidelines
+- Operational risk assessments are conducted quarterly.
+- High-risk activities require department director approval.
+- Critical operational incidents must be reported within 1 hour.
+- Corrective action plans must be submitted within 5 working days.
+
+3. Support
+Consult the Operational Risk Manager for clarification.
+
+Practical Examples
+1. A critical incident detected at 10 AM must be reported within one hour.
+
+Exceptions and Special Cases
+1. Temporary mitigation does not replace the required corrective action plan.
+
+Synthetic document for educational use.

@@ -1,0 +1,33 @@
+NovaTech Solutions
+Customer Satisfaction Guidelines
+
+Document ID: CS-115
+Policy ID: CS-CUSTOMER-SATISFACTION
+Department: Customer Support
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Customer Support Only
+Document Owner: Customer Quality Manager
+
+1. Overview
+Recommended practices for customer satisfaction.
+
+2. Guidelines
+- Customer satisfaction surveys are sent after ticket closure.
+- The target customer satisfaction score is 90% or higher.
+- Customers providing ratings below 3 out of 5 must receive follow-up within 48 hours.
+- Customer satisfaction reports are reviewed monthly.
+
+3. Support
+Consult the Customer Quality Manager for clarification.
+
+Practical Examples
+1. A rating of 2 out of 5 requires follow-up within 48 hours.
+
+Exceptions and Special Cases
+1. A low rating must not be removed from monthly reporting.
+
+Synthetic document for educational use.

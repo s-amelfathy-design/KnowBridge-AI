@@ -1,0 +1,34 @@
+NovaTech Solutions
+Process Improvement Policy
+
+Document ID: OPS-103
+Policy ID: OPS-PROCESS-IMPROVEMENT
+Department: Operations
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Continuous Improvement Manager
+
+1. Purpose
+Define the official requirements for process improvement.
+
+2. Policy Requirements
+1. Employees may submit improvement proposals through the operations portal.
+2. Improvement proposals must include measurable success criteria.
+3. Approved initiatives are reviewed every 30 days.
+4. Process changes require documented impact assessments.
+
+3. Responsibilities
+Policy owner: Continuous Improvement Manager.
+
+Exceptions and Special Cases
+1. A pilot does not remove the requirement for a documented impact assessment.
+
+Related Documents
+1. Quality Assurance
+2. Operational Risk
+
+Synthetic document for educational use.

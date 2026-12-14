@@ -1,0 +1,36 @@
+NovaTech Solutions
+Internal Audit Procedure
+
+Document ID: CMP-106
+Policy ID: CMP-INTERNAL-AUDIT
+Department: Compliance
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Compliance Only
+Document Owner: Internal Audit Manager
+
+1. Objective
+Ensure correct implementation of internal audit.
+
+2. Procedure and Requirements
+Requirement 1: Internal audits are conducted twice per year.
+Requirement 2: Audit findings must be classified by severity.
+Requirement 3: Critical audit findings require corrective action within 15 days.
+Requirement 4: Audit records must be retained for 7 years.
+
+3. Escalation
+Contact the Internal Audit Manager for unresolved issues.
+
+Operational Workflow
+1. Plan audit
+2. Classify findings
+3. Assign corrective actions
+4. Archive evidence
+
+Exceptions and Special Cases
+1. A finding cannot be marked closed without evidence of correction.
+
+Synthetic document for educational use.

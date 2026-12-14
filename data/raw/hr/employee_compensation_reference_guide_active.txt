@@ -1,0 +1,35 @@
+NovaTech Solutions
+Employee Compensation Reference Guide
+
+Document ID: HR-121
+Policy ID: HR-EMPLOYEE-COMPENSATION
+Department: Human Resources
+Document Type: Reference Guide
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: HR Only
+Document Owner: HR Compensation Manager
+
+1. Introduction
+Reference information for employee compensation.
+
+2. Reference Requirements
+Reference ID | Requirement
+REF-001 | Salary reviews are conducted annually in April.
+REF-002 | Performance bonuses range from 5% to 15% of annual base salary.
+REF-003 | Overtime requires prior manager approval.
+REF-004 | Salary adjustments require HR and Finance approval.
+
+3. Document Owner
+HR Compensation Manager
+
+Practical Examples
+1. A 10% bonus on a 24000 USD annual salary is 2400 USD.
+
+Related Documents
+1. Financial Reporting
+2. Promotion Guidelines
+
+Synthetic document for educational use.

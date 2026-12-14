@@ -1,0 +1,36 @@
+NovaTech Solutions
+Regulatory Compliance FAQ
+
+Document ID: CMP-118
+Policy ID: CMP-REGULATORY-COMPLIANCE
+Department: Compliance
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Compliance Only
+Document Owner: Compliance Director
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for regulatory compliance?
+A:
+- Applicable regulatory requirements must be reviewed quarterly.
+- Employees must complete annual compliance training.
+- Compliance exceptions require written authorization.
+- Evidence of regulatory compliance must be documented.
+
+Q: Who is responsible for this topic?
+A: Compliance Director.
+
+Q: Who can access this document?
+A: Compliance Only.
+
+Practical Examples
+1. A quarterly review should record the requirements assessed and supporting evidence.
+
+Exceptions and Special Cases
+1. An exception requires written authorization rather than informal consent.
+
+Synthetic document for educational use.

@@ -1,0 +1,34 @@
+NovaTech Solutions
+Vendor Payments Policy
+
+Document ID: FIN-105
+Policy ID: FIN-VENDOR-PAYMENTS
+Department: Finance
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Finance Only
+Document Owner: Vendor Finance Manager
+
+1. Purpose
+Define the official requirements for vendor payments.
+
+2. Policy Requirements
+1. Vendors must complete financial verification before payment.
+2. Bank account changes require independent verification.
+3. Vendor payment batches are processed every Thursday.
+4. Urgent payments require Finance Manager approval.
+
+3. Responsibilities
+Policy owner: Vendor Finance Manager.
+
+Exceptions and Special Cases
+1. Urgency does not remove the verification requirement.
+
+Related Documents
+1. Invoice Processing
+2. Third-Party Risk Management
+
+Synthetic document for educational use.

@@ -1,0 +1,36 @@
+NovaTech Solutions
+Service Level Agreements FAQ
+
+Document ID: CS-118
+Policy ID: CS-SERVICE-LEVEL-AGREEMENTS
+Department: Customer Support
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Service Delivery Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for service level agreements?
+A:
+- Priority 1 tickets require an initial response within 15 minutes.
+- Priority 2 tickets require an initial response within 1 hour.
+- Priority 3 tickets require an initial response within 4 business hours.
+- Monthly SLA compliance must remain above 95%.
+
+Q: Who is responsible for this topic?
+A: Service Delivery Manager.
+
+Q: Who can access this document?
+A: All Employees.
+
+Practical Examples
+1. A Priority 1 ticket opened at 10 AM requires an initial response by 10:15 AM.
+
+Exceptions and Special Cases
+1. A response is not the same as resolution; both timestamps should be recorded.
+
+Synthetic document for educational use.

@@ -1,0 +1,39 @@
+NovaTech Solutions
+Employee Training Procedure
+
+Document ID: HR-109
+Policy ID: HR-EMPLOYEE-TRAINING
+Department: Human Resources
+Document Type: Procedure
+Version: 2.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Learning and Development Manager
+
+1. Objective
+Ensure correct implementation of employee training.
+
+2. Procedure and Requirements
+Requirement 1: Each employee receives an annual training budget of 1500 USD.
+Requirement 2: Training expenses require manager approval.
+Requirement 3: Mandatory compliance training must be completed annually.
+Requirement 4: External certification exams require HR approval.
+
+3. Escalation
+Contact the Learning and Development Manager for unresolved issues.
+
+Operational Workflow
+1. Identify the required training course.
+2. Check the remaining annual training budget.
+3. Submit a training request through the HR portal.
+4. Obtain direct manager approval.
+5. Obtain HR approval for external certification exams.
+6. Complete the training and submit evidence of completion.
+
+Exceptions and Special Cases
+1. Mandatory compliance training is funded separately and does not reduce the individual training budget.
+2. Training expenses exceeding the annual budget require HR and Finance approval.
+
+Synthetic document for educational use.

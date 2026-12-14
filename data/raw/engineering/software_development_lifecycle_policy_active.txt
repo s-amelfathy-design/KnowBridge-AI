@@ -1,0 +1,34 @@
+NovaTech Solutions
+Software Development Lifecycle Policy
+
+Document ID: ENG-102
+Policy ID: ENG-SOFTWARE-DEVELOPMENT-LIFECYCLE
+Department: Engineering
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Engineering Only
+Document Owner: Software Engineering Manager
+
+1. Purpose
+Define the official requirements for software development lifecycle.
+
+2. Policy Requirements
+1. All source code must be maintained in approved Git repositories.
+2. New features require documented acceptance criteria.
+3. Production releases require successful automated testing.
+4. Critical defects must be resolved before production deployment.
+
+3. Responsibilities
+Policy owner: Software Engineering Manager.
+
+Exceptions and Special Cases
+1. A critical defect blocks production deployment even when other tests pass.
+
+Related Documents
+1. Code Review Standards
+2. Release Management
+
+Synthetic document for educational use.

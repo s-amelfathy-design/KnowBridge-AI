@@ -1,0 +1,33 @@
+NovaTech Solutions
+System Architecture Guidelines
+
+Document ID: ENG-111
+Policy ID: ENG-SYSTEM-ARCHITECTURE
+Department: Engineering
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Engineering Only
+Document Owner: Principal Software Architect
+
+1. Overview
+Recommended practices for system architecture.
+
+2. Guidelines
+- Production services must use approved architectural standards.
+- External API communication must use HTTPS.
+- Critical services must support horizontal scaling.
+- Architecture decisions must be recorded in Architecture Decision Records.
+
+3. Support
+Consult the Principal Software Architect for clarification.
+
+Practical Examples
+1. A new external API must communicate using HTTPS.
+
+Exceptions and Special Cases
+1. A proposed architecture deviation must be documented and reviewed rather than silently deployed.
+
+Synthetic document for educational use.

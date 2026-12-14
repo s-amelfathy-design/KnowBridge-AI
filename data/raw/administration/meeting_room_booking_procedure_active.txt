@@ -1,0 +1,36 @@
+NovaTech Solutions
+Meeting Room Booking Procedure
+
+Document ID: ADM-108
+Policy ID: ADM-MEETING-ROOM-BOOKING
+Department: Administration
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Office Administration Manager
+
+1. Objective
+Ensure correct implementation of meeting room booking.
+
+2. Procedure and Requirements
+Requirement 1: Meeting rooms must be reserved through the office booking system.
+Requirement 2: Employees may book meeting rooms up to 30 days in advance.
+Requirement 3: Standard meeting room reservations are limited to 3 hours.
+Requirement 4: Reservations are automatically released after 15 minutes of inactivity.
+
+3. Escalation
+Contact the Office Administration Manager for unresolved issues.
+
+Operational Workflow
+1. Select room
+2. Check availability
+3. Submit booking
+4. Release room after meeting
+
+Exceptions and Special Cases
+1. Longer reservations should be referred to Administration for review.
+
+Synthetic document for educational use.

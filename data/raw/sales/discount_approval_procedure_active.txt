@@ -1,0 +1,36 @@
+NovaTech Solutions
+Discount Approval Procedure
+
+Document ID: SAL-110
+Policy ID: SAL-DISCOUNT-APPROVAL
+Department: Sales
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Sales Only
+Document Owner: Sales Director
+
+1. Objective
+Ensure correct implementation of discount approval.
+
+2. Procedure and Requirements
+Requirement 1: Sales representatives may approve discounts up to 5%.
+Requirement 2: Discounts above 5% and up to 15% require Sales Manager approval.
+Requirement 3: Discounts above 15% require Sales Director approval.
+Requirement 4: All approved discounts must be documented in the CRM.
+
+3. Escalation
+Contact the Sales Director for unresolved issues.
+
+Operational Workflow
+1. Calculate requested discount
+2. Identify approver
+3. Obtain decision
+4. Record approved discount in CRM
+
+Exceptions and Special Cases
+1. A discount above 15% must be routed to the Sales Director.
+
+Synthetic document for educational use.

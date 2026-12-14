@@ -1,0 +1,35 @@
+NovaTech Solutions
+Device Management Reference Guide
+
+Document ID: IT-125
+Policy ID: IT-DEVICE-MANAGEMENT
+Department: Information Technology
+Document Type: Reference Guide
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: IT Asset Manager
+
+1. Introduction
+Reference information for device management.
+
+2. Reference Requirements
+Reference ID | Requirement
+REF-001 | Company laptops are replaced every 4 years.
+REF-002 | Security updates must be installed within 7 days.
+REF-003 | Lost devices must be reported within 1 hour.
+REF-004 | Personal devices require IT approval before accessing company resources.
+
+3. Document Owner
+IT Asset Manager
+
+Practical Examples
+1. A laptop issued in 2022 reaches its normal replacement year in 2026.
+
+Related Documents
+1. Network Access
+2. Security Policy
+
+Synthetic document for educational use.

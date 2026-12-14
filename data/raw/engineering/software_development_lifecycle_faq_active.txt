@@ -1,0 +1,36 @@
+NovaTech Solutions
+Software Development Lifecycle FAQ
+
+Document ID: ENG-117
+Policy ID: ENG-SOFTWARE-DEVELOPMENT-LIFECYCLE
+Department: Engineering
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Engineering Only
+Document Owner: Software Engineering Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for software development lifecycle?
+A:
+- All source code must be maintained in approved Git repositories.
+- New features require documented acceptance criteria.
+- Production releases require successful automated testing.
+- Critical defects must be resolved before production deployment.
+
+Q: Who is responsible for this topic?
+A: Software Engineering Manager.
+
+Q: Who can access this document?
+A: Engineering Only.
+
+Practical Examples
+1. A feature without acceptance criteria is not ready for normal implementation planning.
+
+Exceptions and Special Cases
+1. A critical defect blocks production deployment even when other tests pass.
+
+Synthetic document for educational use.

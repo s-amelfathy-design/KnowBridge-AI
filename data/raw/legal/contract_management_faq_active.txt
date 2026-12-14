@@ -1,0 +1,36 @@
+NovaTech Solutions
+Contract Management FAQ
+
+Document ID: LEG-116
+Policy ID: LEG-CONTRACT-MANAGEMENT
+Department: Legal
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Legal Only
+Document Owner: Legal Contracts Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for contract management?
+A:
+- All external contracts require legal review before signature.
+- Contract renewal reviews begin 60 days before expiration.
+- Signed contracts must be retained for 7 years after expiration.
+- Contract amendments require approval from all relevant parties.
+
+Q: Who is responsible for this topic?
+A: Legal Contracts Manager.
+
+Q: Who can access this document?
+A: Legal Only.
+
+Practical Examples
+1. A contract expiring August 30 requires renewal review 60 days beforehand.
+
+Exceptions and Special Cases
+1. An amendment cannot bypass approval because the original contract was signed.
+
+Synthetic document for educational use.

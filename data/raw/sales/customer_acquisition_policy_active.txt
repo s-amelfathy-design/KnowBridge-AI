@@ -1,0 +1,34 @@
+NovaTech Solutions
+Customer Acquisition Policy
+
+Document ID: SAL-104
+Policy ID: SAL-CUSTOMER-ACQUISITION
+Department: Sales
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Sales Only
+Document Owner: Business Development Manager
+
+1. Purpose
+Define the official requirements for customer acquisition.
+
+2. Policy Requirements
+1. New customer accounts require identity and business verification.
+2. Customer onboarding must begin within 5 working days of contract signature.
+3. Enterprise customers receive a dedicated account manager.
+4. Customer acquisition performance is reviewed monthly.
+
+3. Responsibilities
+Policy owner: Business Development Manager.
+
+Exceptions and Special Cases
+1. Onboarding cannot substitute for identity and business verification.
+
+Related Documents
+1. Lead Qualification
+2. Contract Management
+
+Synthetic document for educational use.

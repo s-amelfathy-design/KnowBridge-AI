@@ -1,0 +1,35 @@
+NovaTech Solutions
+Payment Approval Reference Guide
+
+Document ID: FIN-123
+Policy ID: FIN-PAYMENT-APPROVAL
+Department: Finance
+Document Type: Reference Guide
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Finance Only
+Document Owner: Treasury Manager
+
+1. Introduction
+Reference information for payment approval.
+
+2. Reference Requirements
+Reference ID | Requirement
+REF-001 | Payments below 5000 USD require department manager approval.
+REF-002 | Payments from 5000 to 25000 USD require Finance Manager approval.
+REF-003 | Payments above 25000 USD require CFO approval.
+REF-004 | Payment requests must include supporting documentation.
+
+3. Document Owner
+Treasury Manager
+
+Practical Examples
+1. A payment of 12000 USD requires Finance Manager approval.
+
+Related Documents
+1. Vendor Payments
+2. Expense Reimbursement
+
+Synthetic document for educational use.

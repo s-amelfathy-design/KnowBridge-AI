@@ -1,0 +1,36 @@
+NovaTech Solutions
+Employee Compensation Procedure
+
+Document ID: HR-106
+Policy ID: HR-EMPLOYEE-COMPENSATION
+Department: Human Resources
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: HR Only
+Document Owner: HR Compensation Manager
+
+1. Objective
+Ensure correct implementation of employee compensation.
+
+2. Procedure and Requirements
+Requirement 1: Salary reviews are conducted annually in April.
+Requirement 2: Performance bonuses range from 5% to 15% of annual base salary.
+Requirement 3: Overtime requires prior manager approval.
+Requirement 4: Salary adjustments require HR and Finance approval.
+
+3. Escalation
+Contact the HR Compensation Manager for unresolved issues.
+
+Operational Workflow
+1. Collect salary review evidence
+2. Calculate proposed adjustment
+3. Obtain HR and Finance approval
+4. Record approved adjustment
+
+Exceptions and Special Cases
+1. An off-cycle salary adjustment still requires HR and Finance approval.
+
+Synthetic document for educational use.

@@ -1,0 +1,36 @@
+NovaTech Solutions
+Vendor Payments FAQ
+
+Document ID: FIN-120
+Policy ID: FIN-VENDOR-PAYMENTS
+Department: Finance
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Finance Only
+Document Owner: Vendor Finance Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for vendor payments?
+A:
+- Vendors must complete financial verification before payment.
+- Bank account changes require independent verification.
+- Vendor payment batches are processed every Thursday.
+- Urgent payments require Finance Manager approval.
+
+Q: Who is responsible for this topic?
+A: Vendor Finance Manager.
+
+Q: Who can access this document?
+A: Finance Only.
+
+Practical Examples
+1. A supplier requesting a new bank account must pass independent verification.
+
+Exceptions and Special Cases
+1. Urgency does not remove the verification requirement.
+
+Synthetic document for educational use.

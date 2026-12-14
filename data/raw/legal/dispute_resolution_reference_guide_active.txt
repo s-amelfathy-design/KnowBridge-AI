@@ -1,0 +1,35 @@
+NovaTech Solutions
+Dispute Resolution Reference Guide
+
+Document ID: LEG-125
+Policy ID: LEG-DISPUTE-RESOLUTION
+Department: Legal
+Document Type: Reference Guide
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Legal Only
+Document Owner: Legal Dispute Manager
+
+1. Introduction
+Reference information for dispute resolution.
+
+2. Reference Requirements
+Reference ID | Requirement
+REF-001 | Contractual disputes must be reported to Legal within 5 working days.
+REF-002 | Internal negotiation is the preferred initial resolution method.
+REF-003 | Unresolved disputes are escalated to the Legal Director after 30 days.
+REF-004 | Settlement agreements require authorized executive approval.
+
+3. Document Owner
+Legal Dispute Manager
+
+Practical Examples
+1. A dispute unresolved after 30 days must be escalated to the Legal Director.
+
+Related Documents
+1. Contract Management
+2. Contract Termination
+
+Synthetic document for educational use.

@@ -1,0 +1,34 @@
+NovaTech Solutions
+Product Pricing Policy
+
+Document ID: SAL-101
+Policy ID: SAL-PRODUCT-PRICING
+Department: Sales
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Sales Only
+Document Owner: Product Pricing Manager
+
+1. Purpose
+Define the official requirements for product pricing.
+
+2. Policy Requirements
+1. The Basic subscription costs 49 USD per month.
+2. The Professional subscription costs 149 USD per month.
+3. The Enterprise subscription starts at 499 USD per month.
+4. Product pricing is reviewed quarterly.
+
+3. Responsibilities
+Policy owner: Product Pricing Manager.
+
+Exceptions and Special Cases
+1. Enterprise pricing starts at 499 USD and is not a fixed final quotation.
+
+Related Documents
+1. Discount Approval
+2. Customer Acquisition
+
+Synthetic document for educational use.

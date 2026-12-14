@@ -1,0 +1,34 @@
+NovaTech Solutions
+Data Backup Policy
+
+Document ID: IT-104
+Policy ID: IT-DATA-BACKUP
+Department: Information Technology
+Document Type: Policy
+Version: 2.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: IT Only
+Document Owner: Database Administrator
+
+1. Purpose
+Define the official requirements for data backup.
+
+2. Policy Requirements
+1. Incremental backups are performed every 24 hours.
+2. Full backups are performed every Sunday.
+3. Daily backups are retained for 30 days.
+4. Backup restoration tests occur every quarter.
+
+3. Responsibilities
+Policy owner: Database Administrator.
+
+Exceptions and Special Cases
+1. A failed backup must be investigated rather than counted as successful.
+
+Related Documents
+1. Disaster Recovery
+2. Cloud Infrastructure
+
+Synthetic document for educational use.

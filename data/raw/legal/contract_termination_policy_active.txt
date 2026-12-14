@@ -1,0 +1,34 @@
+NovaTech Solutions
+Contract Termination Policy
+
+Document ID: LEG-104
+Policy ID: LEG-CONTRACT-TERMINATION
+Department: Legal
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Legal Only
+Document Owner: Legal Affairs Manager
+
+1. Purpose
+Define the official requirements for contract termination.
+
+2. Policy Requirements
+1. Standard contract termination requires 30 days written notice unless the contract specifies otherwise.
+2. Early termination requires legal review.
+3. Outstanding contractual obligations must be documented.
+4. Termination records must be retained for 7 years.
+
+3. Responsibilities
+Policy owner: Legal Affairs Manager.
+
+Exceptions and Special Cases
+1. Early termination requires legal review even if both operational teams agree.
+
+Related Documents
+1. Contract Management
+2. Dispute Resolution
+
+Synthetic document for educational use.

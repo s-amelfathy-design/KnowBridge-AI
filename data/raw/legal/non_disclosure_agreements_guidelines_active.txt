@@ -1,0 +1,33 @@
+NovaTech Solutions
+Non-Disclosure Agreements Guidelines
+
+Document ID: LEG-113
+Policy ID: LEG-NON-DISCLOSURE-AGREEMENTS
+Department: Legal
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Legal Counsel
+
+1. Overview
+Recommended practices for non-disclosure agreements.
+
+2. Guidelines
+- External parties must sign an NDA before receiving confidential information.
+- Standard confidentiality obligations remain effective for 3 years after agreement termination.
+- NDA exceptions require Legal Department approval.
+- Suspected confidentiality breaches must be reported within 24 hours.
+
+3. Support
+Consult the Legal Counsel for clarification.
+
+Practical Examples
+1. An agreement terminating in 2026 normally retains confidentiality obligations for three years.
+
+Exceptions and Special Cases
+1. Any exception to the NDA process requires Legal approval.
+
+Synthetic document for educational use.

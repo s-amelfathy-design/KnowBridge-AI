@@ -1,0 +1,34 @@
+NovaTech Solutions
+Contract Management Policy
+
+Document ID: LEG-101
+Policy ID: LEG-CONTRACT-MANAGEMENT
+Department: Legal
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Legal Only
+Document Owner: Legal Contracts Manager
+
+1. Purpose
+Define the official requirements for contract management.
+
+2. Policy Requirements
+1. All external contracts require legal review before signature.
+2. Contract renewal reviews begin 60 days before expiration.
+3. Signed contracts must be retained for 7 years after expiration.
+4. Contract amendments require approval from all relevant parties.
+
+3. Responsibilities
+Policy owner: Legal Contracts Manager.
+
+Exceptions and Special Cases
+1. An amendment cannot bypass approval because the original contract was signed.
+
+Related Documents
+1. Contract Termination
+2. Non-Disclosure Agreements
+
+Synthetic document for educational use.

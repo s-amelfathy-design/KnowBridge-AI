@@ -1,0 +1,35 @@
+NovaTech Solutions
+Supply Chain Management Reference Guide
+
+Document ID: OPS-124
+Policy ID: OPS-SUPPLY-CHAIN-MANAGEMENT
+Department: Operations
+Document Type: Reference Guide
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Operations Only
+Document Owner: Supply Chain Manager
+
+1. Introduction
+Reference information for supply chain management.
+
+2. Reference Requirements
+Reference ID | Requirement
+REF-001 | Suppliers must complete an annual performance assessment.
+REF-002 | The target on-time delivery rate is 98%.
+REF-003 | Critical supply shortages must be escalated within 2 hours.
+REF-004 | Alternative suppliers require procurement approval.
+
+3. Document Owner
+Supply Chain Manager
+
+Practical Examples
+1. 97 on-time deliveries out of 100 fall below the 98% target.
+
+Related Documents
+1. Inventory Management
+2. Vendor Payments
+
+Synthetic document for educational use.

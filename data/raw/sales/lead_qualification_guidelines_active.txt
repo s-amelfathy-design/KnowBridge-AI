@@ -1,0 +1,33 @@
+NovaTech Solutions
+Lead Qualification Guidelines
+
+Document ID: SAL-113
+Policy ID: SAL-LEAD-QUALIFICATION
+Department: Sales
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Sales Only
+Document Owner: Sales Development Manager
+
+1. Overview
+Recommended practices for lead qualification.
+
+2. Guidelines
+- New leads must be reviewed within 24 hours.
+- Lead qualification requires budget, authority, need, and timeline assessment.
+- Qualified leads must be registered in the CRM system.
+- Inactive leads are reviewed after 30 days.
+
+3. Support
+Consult the Sales Development Manager for clarification.
+
+Practical Examples
+1. A lead without a confirmed budget has an incomplete qualification assessment.
+
+Exceptions and Special Cases
+1. An inactive lead must still be reviewed after 30 days.
+
+Synthetic document for educational use.

@@ -1,0 +1,36 @@
+NovaTech Solutions
+Visitor Registration FAQ
+
+Document ID: ADM-117
+Policy ID: ADM-VISITOR-REGISTRATION
+Department: Administration
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Office Security Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for visitor registration?
+A:
+- Visitors must be registered at least 24 hours before arrival.
+- All visitors must present valid identification.
+- Visitor access badges expire at 6 PM on the day of issuance.
+- Visitors must be accompanied by an authorized employee.
+
+Q: Who is responsible for this topic?
+A: Office Security Manager.
+
+Q: Who can access this document?
+A: All Employees.
+
+Practical Examples
+1. A visitor arriving at 2 PM must return or renew the badge before its 6 PM expiry.
+
+Exceptions and Special Cases
+1. An unregistered visitor should be referred to office security rather than admitted automatically.
+
+Synthetic document for educational use.

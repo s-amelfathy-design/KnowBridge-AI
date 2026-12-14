@@ -1,0 +1,35 @@
+NovaTech Solutions
+Intellectual Property Reference Guide
+
+Document ID: LEG-122
+Policy ID: LEG-INTELLECTUAL-PROPERTY
+Department: Legal
+Document Type: Reference Guide
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Intellectual Property Counsel
+
+1. Introduction
+Reference information for intellectual property.
+
+2. Reference Requirements
+Reference ID | Requirement
+REF-001 | Intellectual property created within assigned employment duties belongs to NovaTech Solutions, subject to applicable agreements and law.
+REF-002 | External use of company intellectual property requires written approval.
+REF-003 | Potential patentable inventions must be reported within 30 days.
+REF-004 | Third-party intellectual property requires appropriate licensing.
+
+3. Document Owner
+Intellectual Property Counsel
+
+Practical Examples
+1. A team planning to embed third-party code must verify its license first.
+
+Related Documents
+1. Code Review Standards
+2. Contract Management
+
+Synthetic document for educational use.

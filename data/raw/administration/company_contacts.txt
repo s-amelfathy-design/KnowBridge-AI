@@ -1,0 +1,12 @@
+NovaTech Solutions
+Company Contacts
+Document ID: ADM-001
+Department: ADMINISTRATION
+Version: 1.0
+Effective Date: January 1, 2026
+Access Level: All Employees
+
+1. Policy and procedure
+HR: hr@novatech.example. IT service desk: it@novatech.example. Finance: finance@novatech.example. Operations: operations@novatech.example. Legal: legal@novatech.example. Administration: admin@novatech.example. All addresses are fictional.
+
+Synthetic document for educational use.

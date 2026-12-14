@@ -1,0 +1,33 @@
+NovaTech Solutions
+Risk Assessment Guidelines
+
+Document ID: CMP-112
+Policy ID: CMP-RISK-ASSESSMENT
+Department: Compliance
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Compliance Only
+Document Owner: Enterprise Risk Manager
+
+1. Overview
+Recommended practices for risk assessment.
+
+2. Guidelines
+- Enterprise risk assessments are conducted quarterly.
+- Risks are evaluated using likelihood and impact scores.
+- Risks scoring 20 or above require executive review.
+- Every identified risk must have an assigned owner.
+
+3. Support
+Consult the Enterprise Risk Manager for clarification.
+
+Practical Examples
+1. A risk scored 22 requires executive review.
+
+Exceptions and Special Cases
+1. A risk below the escalation threshold still requires an assigned owner.
+
+Synthetic document for educational use.

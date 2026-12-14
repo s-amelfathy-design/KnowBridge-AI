@@ -1,0 +1,33 @@
+NovaTech Solutions
+Inventory Management Guidelines
+
+Document ID: OPS-112
+Policy ID: OPS-INVENTORY-MANAGEMENT
+Department: Operations
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Operations Only
+Document Owner: Inventory Manager
+
+1. Overview
+Recommended practices for inventory management.
+
+2. Guidelines
+- Physical inventory counts are conducted monthly.
+- Inventory discrepancies above 3% require investigation.
+- Stock replenishment is triggered at 20% of maximum capacity.
+- Damaged inventory must be reported within 48 hours.
+
+3. Support
+Consult the Inventory Manager for clarification.
+
+Practical Examples
+1. A warehouse with capacity for 1000 units triggers replenishment at 200 units.
+
+Exceptions and Special Cases
+1. Damaged stock must be recorded separately from usable inventory.
+
+Synthetic document for educational use.

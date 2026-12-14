@@ -1,0 +1,34 @@
+NovaTech Solutions
+Financial Reporting Policy
+
+Document ID: FIN-102
+Policy ID: FIN-FINANCIAL-REPORTING
+Department: Finance
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Finance Only
+Document Owner: Financial Controller
+
+1. Purpose
+Define the official requirements for financial reporting.
+
+2. Policy Requirements
+1. Monthly financial reports are due by the fifth working day.
+2. Quarterly reports require CFO approval.
+3. Financial records must be retained for 7 years.
+4. All financial reports must use USD as the reporting currency.
+
+3. Responsibilities
+Policy owner: Financial Controller.
+
+Exceptions and Special Cases
+1. A late report requires notification to the Financial Controller, not omission of the report.
+
+Related Documents
+1. Annual Budget Planning
+2. Invoice Processing
+
+Synthetic document for educational use.

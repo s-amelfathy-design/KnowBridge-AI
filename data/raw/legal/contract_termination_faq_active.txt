@@ -1,0 +1,36 @@
+NovaTech Solutions
+Contract Termination FAQ
+
+Document ID: LEG-119
+Policy ID: LEG-CONTRACT-TERMINATION
+Department: Legal
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Legal Only
+Document Owner: Legal Affairs Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for contract termination?
+A:
+- Standard contract termination requires 30 days written notice unless the contract specifies otherwise.
+- Early termination requires legal review.
+- Outstanding contractual obligations must be documented.
+- Termination records must be retained for 7 years.
+
+Q: Who is responsible for this topic?
+A: Legal Affairs Manager.
+
+Q: Who can access this document?
+A: Legal Only.
+
+Practical Examples
+1. A contract with its own notice clause must be evaluated against that clause.
+
+Exceptions and Special Cases
+1. Early termination requires legal review even if both operational teams agree.
+
+Synthetic document for educational use.

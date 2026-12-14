@@ -1,0 +1,36 @@
+NovaTech Solutions
+Customer Acquisition FAQ
+
+Document ID: SAL-119
+Policy ID: SAL-CUSTOMER-ACQUISITION
+Department: Sales
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Sales Only
+Document Owner: Business Development Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for customer acquisition?
+A:
+- New customer accounts require identity and business verification.
+- Customer onboarding must begin within 5 working days of contract signature.
+- Enterprise customers receive a dedicated account manager.
+- Customer acquisition performance is reviewed monthly.
+
+Q: Who is responsible for this topic?
+A: Business Development Manager.
+
+Q: Who can access this document?
+A: Sales Only.
+
+Practical Examples
+1. An enterprise customer receives a dedicated account manager after acquisition.
+
+Exceptions and Special Cases
+1. Onboarding cannot substitute for identity and business verification.
+
+Synthetic document for educational use.

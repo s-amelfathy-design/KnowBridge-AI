@@ -1,0 +1,35 @@
+NovaTech Solutions
+Quality Assurance Reference Guide
+
+Document ID: OPS-121
+Policy ID: OPS-QUALITY-ASSURANCE
+Department: Operations
+Document Type: Reference Guide
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Operations Only
+Document Owner: Quality Assurance Manager
+
+1. Introduction
+Reference information for quality assurance.
+
+2. Reference Requirements
+Reference ID | Requirement
+REF-001 | All deliverables must pass quality checks before release.
+REF-002 | The maximum acceptable defect rate is 2%.
+REF-003 | Critical defects must be resolved within 24 hours.
+REF-004 | Quality performance reports are reviewed monthly.
+
+3. Document Owner
+Quality Assurance Manager
+
+Practical Examples
+1. Three defects in 100 units exceed the 2% acceptable rate.
+
+Related Documents
+1. Process Improvement
+2. Code Review Standards
+
+Synthetic document for educational use.

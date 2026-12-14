@@ -1,0 +1,34 @@
+NovaTech Solutions
+Workplace Safety Policy
+
+Document ID: ADM-105
+Policy ID: ADM-WORKPLACE-SAFETY
+Department: Administration
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Health and Safety Manager
+
+1. Purpose
+Define the official requirements for workplace safety.
+
+2. Policy Requirements
+1. Emergency evacuation drills are conducted every 6 months.
+2. Workplace accidents must be reported within 1 hour.
+3. Employees must complete annual workplace safety training.
+4. Emergency exits must remain unobstructed at all times.
+
+3. Responsibilities
+Policy owner: Health and Safety Manager.
+
+Exceptions and Special Cases
+1. A blocked emergency exit requires immediate attention rather than waiting for a drill.
+
+Related Documents
+1. Facility Management
+2. Incident Reporting
+
+Synthetic document for educational use.

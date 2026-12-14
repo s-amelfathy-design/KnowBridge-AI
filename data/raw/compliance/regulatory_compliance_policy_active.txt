@@ -1,0 +1,34 @@
+NovaTech Solutions
+Regulatory Compliance Policy
+
+Document ID: CMP-103
+Policy ID: CMP-REGULATORY-COMPLIANCE
+Department: Compliance
+Document Type: Policy
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Compliance Only
+Document Owner: Compliance Director
+
+1. Purpose
+Define the official requirements for regulatory compliance.
+
+2. Policy Requirements
+1. Applicable regulatory requirements must be reviewed quarterly.
+2. Employees must complete annual compliance training.
+3. Compliance exceptions require written authorization.
+4. Evidence of regulatory compliance must be documented.
+
+3. Responsibilities
+Policy owner: Compliance Director.
+
+Exceptions and Special Cases
+1. An exception requires written authorization rather than informal consent.
+
+Related Documents
+1. Internal Audit
+2. Employee Training
+
+Synthetic document for educational use.

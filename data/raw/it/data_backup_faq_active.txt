@@ -1,0 +1,36 @@
+NovaTech Solutions
+Data Backup FAQ
+
+Document ID: IT-119
+Policy ID: IT-DATA-BACKUP
+Department: Information Technology
+Document Type: FAQ
+Version: 2.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: IT Only
+Document Owner: Database Administrator
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for data backup?
+A:
+- Incremental backups are performed every 24 hours.
+- Full backups are performed every Sunday.
+- Daily backups are retained for 30 days.
+- Backup restoration tests occur every quarter.
+
+Q: Who is responsible for this topic?
+A: Database Administrator.
+
+Q: Who can access this document?
+A: IT Only.
+
+Practical Examples
+1. A daily backup dated June 1 is subject to the 30-day retention rule.
+
+Exceptions and Special Cases
+1. A failed backup must be investigated rather than counted as successful.
+
+Synthetic document for educational use.

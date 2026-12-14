@@ -1,0 +1,36 @@
+NovaTech Solutions
+Workplace Safety FAQ
+
+Document ID: ADM-120
+Policy ID: ADM-WORKPLACE-SAFETY
+Department: Administration
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Health and Safety Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for workplace safety?
+A:
+- Emergency evacuation drills are conducted every 6 months.
+- Workplace accidents must be reported within 1 hour.
+- Employees must complete annual workplace safety training.
+- Emergency exits must remain unobstructed at all times.
+
+Q: Who is responsible for this topic?
+A: Health and Safety Manager.
+
+Q: Who can access this document?
+A: All Employees.
+
+Practical Examples
+1. An accident occurring at 11 AM must be reported within one hour.
+
+Exceptions and Special Cases
+1. A blocked emergency exit requires immediate attention rather than waiting for a drill.
+
+Synthetic document for educational use.

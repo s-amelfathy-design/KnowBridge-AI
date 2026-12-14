@@ -1,0 +1,36 @@
+NovaTech Solutions
+Customer Complaint Handling Procedure
+
+Document ID: CS-106
+Policy ID: CS-CUSTOMER-COMPLAINT-HANDLING
+Department: Customer Support
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Customer Support Only
+Document Owner: Customer Experience Manager
+
+1. Objective
+Ensure correct implementation of customer complaint handling.
+
+2. Procedure and Requirements
+Requirement 1: Customer complaints must be acknowledged within 4 business hours.
+Requirement 2: Standard complaints must be resolved within 3 working days.
+Requirement 3: Unresolved complaints must be escalated to a support supervisor.
+Requirement 4: All complaint resolutions must be recorded in the CRM system.
+
+3. Escalation
+Contact the Customer Experience Manager for unresolved issues.
+
+Operational Workflow
+1. Register complaint in CRM
+2. Acknowledge customer
+3. Investigate issue
+4. Record resolution or escalate
+
+Exceptions and Special Cases
+1. Unresolved complaints must be escalated instead of closed to meet a target.
+
+Synthetic document for educational use.

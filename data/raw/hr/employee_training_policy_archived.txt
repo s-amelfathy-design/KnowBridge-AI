@@ -1,0 +1,27 @@
+NovaTech Solutions
+Employee Training Policy
+
+Document ID: HR-126
+Policy ID: HR-EMPLOYEE-TRAINING
+Department: Human Resources
+Document Type: Policy
+Version: 1.0
+Status: Archived
+Effective Date: January 1, 2025
+Expiry Date: December 31, 2025
+Access Level: All Employees
+Document Owner: Learning and Development Manager
+
+1. Purpose
+Define the official requirements for employee training.
+
+2. Policy Requirements
+1. Each employee receives an annual training budget of 1000 USD.
+2. Training expenses require manager approval.
+3. Mandatory compliance training must be completed annually.
+4. External certification exams require HR approval.
+
+3. Responsibilities
+Policy owner: Learning and Development Manager.
+
+Synthetic document for educational use.

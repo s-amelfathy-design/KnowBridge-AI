@@ -1,0 +1,33 @@
+NovaTech Solutions
+Office Equipment Guidelines
+
+Document ID: ADM-114
+Policy ID: ADM-OFFICE-EQUIPMENT
+Department: Administration
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Office Equipment Coordinator
+
+1. Overview
+Recommended practices for office equipment.
+
+2. Guidelines
+- Office equipment requests must be submitted through the administration portal.
+- Equipment requests exceeding 500 USD require manager approval.
+- Standard equipment requests are fulfilled within 5 working days.
+- Damaged equipment must be reported within 24 hours.
+
+3. Support
+Consult the Office Equipment Coordinator for clarification.
+
+Practical Examples
+1. A 650 USD equipment request needs manager approval.
+
+Exceptions and Special Cases
+1. Damaged equipment reporting remains necessary even if replacement is already requested.
+
+Synthetic document for educational use.

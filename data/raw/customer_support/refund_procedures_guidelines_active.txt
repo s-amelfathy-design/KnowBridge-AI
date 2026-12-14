@@ -1,0 +1,33 @@
+NovaTech Solutions
+Refund Procedures Guidelines
+
+Document ID: CS-112
+Policy ID: CS-REFUND-PROCEDURES
+Department: Customer Support
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Customer Support Only
+Document Owner: Customer Support Operations Manager
+
+1. Overview
+Recommended practices for refund procedures.
+
+2. Guidelines
+- Eligible refund requests must be submitted within 30 calendar days of purchase.
+- Refunds up to 100 USD may be approved by support agents.
+- Refunds above 100 USD require supervisor approval.
+- Approved refunds are processed within 7 working days.
+
+3. Support
+Consult the Customer Support Operations Manager for clarification.
+
+Practical Examples
+1. A 120 USD eligible refund requires supervisor approval.
+
+Exceptions and Special Cases
+1. A request outside 30 days must be reviewed for eligibility rather than automatically approved.
+
+Synthetic document for educational use.

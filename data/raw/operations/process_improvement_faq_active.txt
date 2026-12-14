@@ -1,0 +1,36 @@
+NovaTech Solutions
+Process Improvement FAQ
+
+Document ID: OPS-118
+Policy ID: OPS-PROCESS-IMPROVEMENT
+Department: Operations
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: All Employees
+Document Owner: Continuous Improvement Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for process improvement?
+A:
+- Employees may submit improvement proposals through the operations portal.
+- Improvement proposals must include measurable success criteria.
+- Approved initiatives are reviewed every 30 days.
+- Process changes require documented impact assessments.
+
+Q: Who is responsible for this topic?
+A: Continuous Improvement Manager.
+
+Q: Who can access this document?
+A: All Employees.
+
+Practical Examples
+1. A proposal to reduce processing time from 10 to 8 minutes targets a 20% reduction.
+
+Exceptions and Special Cases
+1. A pilot does not remove the requirement for a documented impact assessment.
+
+Synthetic document for educational use.

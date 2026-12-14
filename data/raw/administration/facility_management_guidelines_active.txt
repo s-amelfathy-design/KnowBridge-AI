@@ -1,0 +1,33 @@
+NovaTech Solutions
+Facility Management Guidelines
+
+Document ID: ADM-111
+Policy ID: ADM-FACILITY-MANAGEMENT
+Department: Administration
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Administration Only
+Document Owner: Facilities Manager
+
+1. Overview
+Recommended practices for facility management.
+
+2. Guidelines
+- Preventive facility maintenance is conducted monthly.
+- Critical facility issues must be addressed within 2 hours.
+- Routine maintenance requests must be completed within 3 working days.
+- Facility modifications require Administration Director approval.
+
+3. Support
+Consult the Facilities Manager for clarification.
+
+Practical Examples
+1. A critical power fault requires attention within two hours.
+
+Exceptions and Special Cases
+1. A facility modification still requires director approval when requested during maintenance.
+
+Synthetic document for educational use.

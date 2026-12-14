@@ -1,0 +1,33 @@
+NovaTech Solutions
+Annual Budget Planning Guidelines
+
+Document ID: FIN-114
+Policy ID: FIN-ANNUAL-BUDGET-PLANNING
+Department: Finance
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Finance Only
+Document Owner: Budget Planning Manager
+
+1. Overview
+Recommended practices for annual budget planning.
+
+2. Guidelines
+- Annual budget proposals must be submitted by October 31.
+- Department budgets are reviewed quarterly.
+- Budget deviations above 10% require CFO approval.
+- Unapproved budget allocations cannot be transferred.
+
+3. Support
+Consult the Budget Planning Manager for clarification.
+
+Practical Examples
+1. A 12% deviation from an approved budget requires CFO approval.
+
+Exceptions and Special Cases
+1. A proposed transfer from an unapproved allocation must not proceed.
+
+Synthetic document for educational use.

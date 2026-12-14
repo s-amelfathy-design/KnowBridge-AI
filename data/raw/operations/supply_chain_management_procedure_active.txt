@@ -1,0 +1,36 @@
+NovaTech Solutions
+Supply Chain Management Procedure
+
+Document ID: OPS-109
+Policy ID: OPS-SUPPLY-CHAIN-MANAGEMENT
+Department: Operations
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Operations Only
+Document Owner: Supply Chain Manager
+
+1. Objective
+Ensure correct implementation of supply chain management.
+
+2. Procedure and Requirements
+Requirement 1: Suppliers must complete an annual performance assessment.
+Requirement 2: The target on-time delivery rate is 98%.
+Requirement 3: Critical supply shortages must be escalated within 2 hours.
+Requirement 4: Alternative suppliers require procurement approval.
+
+3. Escalation
+Contact the Supply Chain Manager for unresolved issues.
+
+Operational Workflow
+1. Measure supplier performance
+2. Identify shortages
+3. Escalate critical shortages
+4. Request alternative supplier approval
+
+Exceptions and Special Cases
+1. An alternative supplier still requires procurement approval during a shortage.
+
+Synthetic document for educational use.

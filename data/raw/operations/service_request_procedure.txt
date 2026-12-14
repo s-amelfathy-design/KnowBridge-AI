@@ -1,0 +1,12 @@
+NovaTech Solutions
+Service Request Procedure
+Document ID: OPS-002
+Department: OPERATIONS
+Version: 1.0
+Effective Date: January 1, 2026
+Access Level: All Employees
+
+1. Policy and procedure
+Submit operational requests through the service portal with a description, location and requested completion date. Standard requests are acknowledged within one working day. Urgent safety issues must be escalated immediately to Operations.
+
+Synthetic document for educational use.

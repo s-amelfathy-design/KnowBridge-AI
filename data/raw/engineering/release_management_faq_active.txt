@@ -1,0 +1,36 @@
+NovaTech Solutions
+Release Management FAQ
+
+Document ID: ENG-120
+Policy ID: ENG-RELEASE-MANAGEMENT
+Department: Engineering
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Engineering Only
+Document Owner: Release Engineering Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for release management?
+A:
+- Standard production releases occur every two weeks.
+- Production deployments require an approved rollback plan.
+- Emergency releases require Engineering Director approval.
+- Post-deployment monitoring must continue for at least 24 hours.
+
+Q: Who is responsible for this topic?
+A: Release Engineering Manager.
+
+Q: Who can access this document?
+A: Engineering Only.
+
+Practical Examples
+1. A deployment at 4 PM requires monitoring until at least 4 PM the next day.
+
+Exceptions and Special Cases
+1. An emergency release still requires director approval and a rollback plan.
+
+Synthetic document for educational use.

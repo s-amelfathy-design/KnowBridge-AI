@@ -1,0 +1,35 @@
+NovaTech Solutions
+Cloud Infrastructure Reference Guide
+
+Document ID: IT-122
+Policy ID: IT-CLOUD-INFRASTRUCTURE
+Department: Information Technology
+Document Type: Reference Guide
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: IT Only
+Document Owner: Cloud Infrastructure Manager
+
+1. Introduction
+Reference information for cloud infrastructure.
+
+2. Reference Requirements
+Reference ID | Requirement
+REF-001 | Production workloads must use approved cloud environments.
+REF-002 | Production infrastructure requires 99.9% availability.
+REF-003 | Cloud resources must include department and project tags.
+REF-004 | Infrastructure changes require change management approval.
+
+3. Document Owner
+Cloud Infrastructure Manager
+
+Practical Examples
+1. A 30-day month at 99.9% availability permits about 43.2 minutes of downtime.
+
+Related Documents
+1. System Architecture
+2. Release Management
+
+Synthetic document for educational use.

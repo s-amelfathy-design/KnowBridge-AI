@@ -1,0 +1,36 @@
+NovaTech Solutions
+Dispute Resolution Procedure
+
+Document ID: LEG-110
+Policy ID: LEG-DISPUTE-RESOLUTION
+Department: Legal
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Legal Only
+Document Owner: Legal Dispute Manager
+
+1. Objective
+Ensure correct implementation of dispute resolution.
+
+2. Procedure and Requirements
+Requirement 1: Contractual disputes must be reported to Legal within 5 working days.
+Requirement 2: Internal negotiation is the preferred initial resolution method.
+Requirement 3: Unresolved disputes are escalated to the Legal Director after 30 days.
+Requirement 4: Settlement agreements require authorized executive approval.
+
+3. Escalation
+Contact the Legal Dispute Manager for unresolved issues.
+
+Operational Workflow
+1. Record dispute
+2. Notify Legal
+3. Attempt negotiation
+4. Escalate unresolved case
+
+Exceptions and Special Cases
+1. Negotiators cannot approve a settlement without authorized executive approval.
+
+Synthetic document for educational use.

@@ -1,0 +1,36 @@
+NovaTech Solutions
+Cloud Infrastructure Procedure
+
+Document ID: IT-107
+Policy ID: IT-CLOUD-INFRASTRUCTURE
+Department: Information Technology
+Document Type: Procedure
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: IT Only
+Document Owner: Cloud Infrastructure Manager
+
+1. Objective
+Ensure correct implementation of cloud infrastructure.
+
+2. Procedure and Requirements
+Requirement 1: Production workloads must use approved cloud environments.
+Requirement 2: Production infrastructure requires 99.9% availability.
+Requirement 3: Cloud resources must include department and project tags.
+Requirement 4: Infrastructure changes require change management approval.
+
+3. Escalation
+Contact the Cloud Infrastructure Manager for unresolved issues.
+
+Operational Workflow
+1. Select approved environment
+2. Apply resource tags
+3. Submit change request
+4. Validate service availability
+
+Exceptions and Special Cases
+1. Emergency infrastructure changes still require change management approval.
+
+Synthetic document for educational use.

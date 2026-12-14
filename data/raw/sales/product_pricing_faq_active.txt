@@ -1,0 +1,36 @@
+NovaTech Solutions
+Product Pricing FAQ
+
+Document ID: SAL-116
+Policy ID: SAL-PRODUCT-PRICING
+Department: Sales
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Sales Only
+Document Owner: Product Pricing Manager
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for product pricing?
+A:
+- The Basic subscription costs 49 USD per month.
+- The Professional subscription costs 149 USD per month.
+- The Enterprise subscription starts at 499 USD per month.
+- Product pricing is reviewed quarterly.
+
+Q: Who is responsible for this topic?
+A: Product Pricing Manager.
+
+Q: Who can access this document?
+A: Sales Only.
+
+Practical Examples
+1. Two Professional subscriptions cost 298 USD per month before discounts.
+
+Exceptions and Special Cases
+1. Enterprise pricing starts at 499 USD and is not a fixed final quotation.
+
+Synthetic document for educational use.

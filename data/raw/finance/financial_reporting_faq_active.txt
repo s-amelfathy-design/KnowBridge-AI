@@ -1,0 +1,36 @@
+NovaTech Solutions
+Financial Reporting FAQ
+
+Document ID: FIN-117
+Policy ID: FIN-FINANCIAL-REPORTING
+Department: Finance
+Document Type: FAQ
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Finance Only
+Document Owner: Financial Controller
+
+1. Frequently Asked Questions
+
+Q: What are the requirements for financial reporting?
+A:
+- Monthly financial reports are due by the fifth working day.
+- Quarterly reports require CFO approval.
+- Financial records must be retained for 7 years.
+- All financial reports must use USD as the reporting currency.
+
+Q: Who is responsible for this topic?
+A: Financial Controller.
+
+Q: Who can access this document?
+A: Finance Only.
+
+Practical Examples
+1. A quarterly report must be routed to the CFO before release.
+
+Exceptions and Special Cases
+1. A late report requires notification to the Financial Controller, not omission of the report.
+
+Synthetic document for educational use.

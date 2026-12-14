@@ -1,0 +1,33 @@
+NovaTech Solutions
+API Documentation Guidelines
+
+Document ID: ENG-114
+Policy ID: ENG-API-DOCUMENTATION
+Department: Engineering
+Document Type: Guidelines
+Version: 1.0
+Status: Active
+Effective Date: January 1, 2026
+Expiry Date: None
+Access Level: Engineering Only
+Document Owner: API Platform Manager
+
+1. Overview
+Recommended practices for api documentation.
+
+2. Guidelines
+- REST APIs must include OpenAPI documentation.
+- Breaking API changes require a new major version.
+- Deprecated API versions require at least 90 days notice.
+- API documentation must include authentication and error response examples.
+
+3. Support
+Consult the API Platform Manager for clarification.
+
+Practical Examples
+1. A breaking change to version 1 requires a new major version.
+
+Exceptions and Special Cases
+1. Deprecation does not remove the obligation to provide at least 90 days notice.
+
+Synthetic document for educational use.
