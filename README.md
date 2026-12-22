@@ -1,5 +1,5 @@
 
-# KnowBridge AI - Enterprise Knowledge Dataset
+# KnowBridge AI - Enterprise Agentic RAG System
 
 ## Overview
 
@@ -167,3 +167,66 @@ scenarios, not necessarily implemented features.
 All documents, policies, business rules, and
 organizational information are fictional and intended
 exclusively for educational and research purposes.
+
+
+## Phase 3 - Document Processing & Advanced Chunking
+
+**Status: Completed**
+
+Implemented a hierarchical semantic chunking pipeline
+for enterprise knowledge retrieval, including:
+
+- Multi-format document processing (PDF, DOCX, TXT)
+- Advanced text preprocessing
+- Multiple chunking strategies
+- Dynamic semantic thresholding
+- Hierarchical parent-child chunking
+- Parent context expansion and deduplication
+- Document metadata propagation
+- Version and access-level metadata preservation
+- Page-level and document-level citation tracking
+- Global dataset validation
+- Persistent chunk storage
+- Automated testing and chunking analytics
+
+### Phase 3 Results
+
+| Metric | Result |
+|---|---:|
+| Processed documents | 260 |
+| Departments | 10 |
+| Cleaned words | 38,023 |
+| Parent chunks | 870 |
+| Child chunks | 1,601 |
+| Total chunks | 2,471 |
+| Content preservation | 100% |
+| Citation coverage | 100% |
+| Automated tests passed | 61/61 |
+| Failed documents | 0 |
+| Global validation errors | 0 |
+
+### Technical Stack
+
+- Python
+- Sentence Transformers
+- all-MiniLM-L6-v2
+- PyTorch
+- NumPy
+- Semantic similarity
+- Hierarchical document processing
+- JSON persistence
+
+### Detailed Documentation
+
+[Phase 3 - Document Processing & Advanced Chunking](docs/phase_3_document_processing.md)
+
+### Current Limitations
+
+The current chunking configuration serves as a baseline.
+Retrieval quality, chunk size optimization, authorization
+enforcement, and end-to-end answer accuracy will be
+evaluated in subsequent phases.
+
+### Next Phase
+
+Phase 4 - Embeddings & Vector Database Indexing
